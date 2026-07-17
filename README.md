@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Alongkar Nawer
 
-<!--
-**Alongkar-Nawer/Alongkar-Nawer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineering Student at Minnesota State University, Mankato
 
-Here are some ideas to get you started:
+## Interests
+- Embedded Systems
+- PCB Design
+- IoT
+- TinyML
+- Hardware Validation
+- Electronics Prototyping
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- Smart Health Monitoring Device
+- Automated Sanding Booth
+- Braille Printer
+- RF Inductor Research
+
+## Connect With Me
+LinkedIn: www.linkedin.com/in/alongkar
+Email: alongkar.nawer@mnsu.edu
